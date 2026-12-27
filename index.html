@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi garaje · GTA VI</title><style>:root{color-scheme:dark;--bg:#101015;--panel:#1a1921;--raised:#23212b;--stroke:#383543;--text:#f7f4fb;--muted:#bfb8cd;--pink:#ff8bae;--lime:#cef795;font:16px/1.45 system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text)}.frame{width:min(1200px,100% - 48px);margin:auto}header{background:radial-gradient(ellipse at 86% 27%,#7b2a57 0%,transparent 49%),linear-gradient(112deg,#191721 28%,#382442 80%);border-bottom:1px solid var(--stroke);overflow:hidden}.brand{display:flex;align-items:center;gap:12px;padding:17px 0;font-weight:800;font-size:.875rem;letter-spacing:.13em}.mark{background:var(--pink);color:#241520;border-radius:8px;padding:5px 8px;letter-spacing:0;font-size:1.04rem}.accent,.hero h1 span{color:var(--pink)}.hero{position:relative;padding:34px 0 42px}.hero:after{content:"";position:absolute;inset:5% -5% -40% 54%;pointer-events:none;background:repeating-linear-gradient(145deg,transparent 0 38px,#ff8bae22 39px 41px,transparent 42px 61px);mask-image:linear-gradient(90deg,transparent,#000)}.eyebrow{margin:0;color:var(--pink);text-transform:uppercase;letter-spacing:.12em;font-size:.875rem;font-weight:750}.hero h1{font-size:clamp(3.2rem,10vw,7.2rem);line-height:.98;letter-spacing:-.08em;margin:8px 0 14px}.subtitle{margin:0;color:#e0d4e4}.summary{display:grid;grid-template-columns:repeat(3,1fr);margin:22px 0 32px;border:1px solid var(--stroke);border-radius:16px;background:var(--panel)}.summary div{padding:12px 20px;display:grid;gap:2px}.summary div+div{border-left:1px solid var(--stroke)}.summary strong{font-size:clamp(1.55rem,4vw,2.1rem);color:var(--lime);font-variant-numeric:tabular-nums}.summary span,.muted,footer{color:var(--muted);font-size:.875rem}.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px}h2{font-size:1.75rem;line-height:1.15;letter-spacing:-.035em;margin:12px 0 16px}.switch{display:flex;gap:5px}.switch button[aria-pressed=true],.primary{background:var(--pink);color:#21131d;border-color:transparent;font-weight:750}.filters{display:grid;grid-template-columns:2fr repeat(3,minmax(0,1fr));gap:12px;margin:12px 0}.filters label,label{display:grid;gap:5px;color:var(--muted);font-size:.875rem;font-weight:650}button,input,select,textarea{font:inherit;background:var(--raised);border:1px solid var(--stroke);border-radius:9px;color:var(--text);min-height:44px;padding:8px 12px}input,select,textarea{width:100%;min-width:0;font-size:1rem}select{appearance:none;padding-right:28px;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-size:5px 5px;background-position:calc(100% - 17px) 50%,calc(100% - 12px) 50%;background-repeat:no-repeat}button{cursor:pointer}button:hover{border-color:var(--pink)}:focus-visible{outline:2px solid var(--lime);outline-offset:3px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:13px}.card{width:100%;text-align:left;background:linear-gradient(150deg,#252230,var(--panel) 70%);border-radius:14px;padding:16px;display:grid;align-content:space-between;gap:10px;overflow-wrap:anywhere}.card h3{line-height:1.18;margin:5px 0;font-size:1.24rem}.card .badge{color:var(--pink);font-size:.875rem}.card .muted{margin:2px 0}.scores{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-top:10px;border-top:1px solid var(--stroke)}.scores b{display:block;color:var(--lime);font-size:1.45rem;font-variant-numeric:tabular-nums}.table-wrap{overflow:auto;border:1px solid var(--stroke);border-radius:12px}table{border-collapse:collapse;min-width:890px;width:100%;text-align:left;font-variant-numeric:tabular-nums}th,td{border-bottom:1px solid var(--stroke);padding:7px 10px;background:var(--panel)}th:first-child,td:first-child{position:sticky;left:0;max-width:185px;z-index:1;background:var(--raised)}td button,th button{border:0;background:transparent;padding:4px;text-align:left}th button{white-space:nowrap}th[aria-sort] button{color:var(--lime)}footer{margin:26px 0 40px}dialog{width:min(660px,100% - 22px);max-height:92dvh;background:var(--panel);color:var(--text);border:1px solid var(--stroke);border-radius:18px;padding:0}dialog::backdrop{background:#08070bce}.dialog-body{padding:20px}.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}.actions{display:flex;align-items:center;gap:12px;margin:12px 0}.actions p{margin:0;color:var(--lime)}.entry{border-top:1px solid var(--stroke);padding:10px 0}.entry ul{padding-left:22px;margin:4px 0;overflow-wrap:anywhere}summary{cursor:pointer}#source-note{overflow-wrap:anywhere}textarea{resize:vertical}
+@media(max-width:670px){.frame{width:calc(100% - 28px)}.hero{padding:22px 0 27px}.summary{margin:14px 0 20px}.summary div{padding:8px 9px}.filters{grid-template-columns:1fr 1fr;gap:8px}.filters label:first-child{grid-column:1/-1}.filters label:last-child{grid-column:1/-1}.dialog-body{padding:14px}th:first-child,td:first-child{max-width:125px}}
+.filters{grid-template-columns:minmax(0,1.6fr) repeat(4,minmax(0,1fr))}
+.vehicle-list{grid-template-columns:minmax(0,1fr);gap:10px}
+.vehicle-list .card{min-width:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(245px,31%);align-items:center;text-align:left;gap:14px;padding:14px 16px}
+.vehicle-list h3,#vehicle-title,td:first-child button{display:flex;gap:.55rem;align-items:baseline}
+.vehicle-list h3{margin:6px 0 2px;font-size:1.04rem;overflow-wrap:anywhere}
+.vehicle-icon{flex:none}
+.vehicle-list .list-note{margin:0;font-size:.88rem}
+.vehicle-list .scores{margin:0}
+.vehicle-list .scores div:first-child b{color:var(--pink)}
+.vehicle-list .scores div:last-child b{color:var(--lime)}
+@media(max-width:670px){
+ .filters{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .filters label:last-child{grid-column:auto}
+ .filters select,.filters input{min-width:0;min-height:44px;font-size:16px}
+ .vehicle-list .card{grid-template-columns:minmax(0,1fr);gap:10px;padding:13px}
+ .vehicle-list .scores{max-width:none}
+ .switch button{min-height:44px}
+}
+</style>
+<body><header><div class="frame"><div class="brand"><b class="mark">VI</b><span>GARAGE<span class="accent"> / </span>VICE CITY</span></div><div class="hero"><p class="eyebrow">Colección personal</p><h1>Mi garaje<span>.</span></h1><p class="subtitle">GTA VI · Inventario del 26 de diciembre de 2026</p></div></div></header>
+<main class="frame"><section class="summary" aria-label="Resumen"><div><strong id="total">32</strong><span>Vehículos</span></div><div><strong id="road">—</strong><span>Mejor carretera</span></div><div><strong id="dirt">—</strong><span>Mejor montaña</span></div></section>
+<section aria-label="Explorar la colección"><div class="section-head"><h2>Colección</h2><div class="switch" aria-label="Vista"><button id="grid" aria-pressed="true">Lista</button><button id="comparison" aria-pressed="false">Tabla</button></div></div>
+<div class="filters"><label>Buscar<input id="search" type="search" placeholder="Modelo, alias o nota"></label><label>Categoría<select id="category"><option value="">Todas</option></select></label><label>Tipo<select id="kind"><option value="">Todos</option><option>Coche</option><option>Moto</option><option>Furgoneta</option><option>Helicóptero</option><option>Avión</option><option>Tanque</option><option>Transporte militar</option></select></label><label>Datos<select id="coverage"><option value="">Todos</option><option value="missing">Con campos vacíos</option><option value="filled">Ficha completa</option></select></label><label>Orden<select id="order"></select></label></div>
+<p class="muted" id="status" role="status">Cargando garaje…</p><div id="results"></div></section><footer>Las ediciones de esta copia se guardan en este navegador. — indica un dato pendiente o no aplicable. Las puntuaciones corresponden a tus preparaciones en el juego.</footer></main>
+<dialog id="detail" aria-labelledby="vehicle-title"><div class="dialog-body"><div class="section-head"><p class="eyebrow" id="vehicle-category"></p><button id="close" type="button">Cerrar</button></div><h2 id="vehicle-title"></h2><p id="provenance" class="muted"></p><p id="source-note"></p><form id="edit"><div class="metrics" id="fields"></div><label>Notas personales<textarea id="notes" rows="3" maxlength="4000" placeholder="Añade tus observaciones"></textarea></label><div class="actions"><button class="primary" type="submit">Guardar cambios</button><p id="save-status" role="status"></p></div></form><div id="alternatives"></div><section><h3>Historial de modificaciones</h3><div id="history" class="muted"></div></section></div></dialog>
+<script type="module">const $ = id => document.getElementById(id);
+const labels = ['Velocidad','Aceleración','Asfalto','Tierra','Fuerza','Montaña','Carretera'];
+const totalScore = stats => stats[5] == null || stats[6] == null ? null : stats[5] + stats[6];
+const columnValue = (vehicle, index) => index === 7 ? totalScore(vehicle.stats) : vehicle.stats[index];
+const decimal = new Intl.NumberFormat('es-ES',{minimumFractionDigits:1,maximumFractionDigits:1});
+const fmt = (value,index) => value == null ? '—' : index < 5 ? decimal.format(value) : String(value);
+const normalized = text => text.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase();
+const escape = text => String(text).replace(/[&<>"']/g,char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[char]);
+const icons = {Coche:'🚘', Moto:'🏍️', Furgoneta:'🚐', Helicóptero:'🚁', Avión:'✈️', Tanque:'🛡️', 'Transporte militar':'🚛'};
+const title = vehicle => '<span class="vehicle-icon" role="img" aria-label="'+vehicle.kind+'">'+icons[vehicle.kind]+'</span><span>'+escape(vehicle.name)+'</span>';
+const date = new Intl.DateTimeFormat('es-ES',{dateStyle:'medium',timeStyle:'short',timeZone:'Europe/Madrid'});
+let vehicles = [], selected, mode = 'grid', sort = 'default', direction = -1;
+const dialog = $('detail');
+
+const libraryBase = [{"id":25,"name":"BF Injection 1973","category":"Campo","kind":"Coche","stats":[7.3,7.5,3.5,8.7,3,876,598],"note":"Récord actual de montaña del garaje.","status":"Confirmado","alternatives":[]},{"id":7,"name":"Schyster / Shifter (furgoneta)","category":"Utilitario","stats":[5.5,7.1,4.6,4.5,7.5,536,583],"note":"Furgoneta en negro mate.","status":"Confirmado","alternatives":[],"kind":"Furgoneta"},{"id":21,"name":"Western Cliffhanger 1972","category":"Moto","stats":[6.7,7.4,5.2,8.1,4,831,644],"note":"Moto de campo.","status":"Confirmado","alternatives":[],"kind":"Moto"},{"id":17,"name":"Vapid Caracara 4x4","category":"Campo","stats":[6.1,7.5,2.9,8.4,9.7,865,546],"note":"4x4 de campo. Fuerza 9,7.","status":"Confirmado","alternatives":[["Asfalto · registro del 15 dic",[6.1,7.9,5,3.4,7.5,367,645]]],"kind":"Coche"},{"id":3,"name":"Stannier 1955","category":"Especial","stats":[5.5,6.1,3.2,4.4,3,352,490],"note":"Regalo con garaje propio. No se puede vender ni eliminar. Aún sin modificar, pendiente de probar mejoras.","status":"Confirmado","alternatives":[],"kind":"Coche"},{"id":4,"name":"Dominator Buggy 1967","category":"Especial","stats":[6.3,7,3.2,8.1,4.9,824,541],"note":"Regalo con garaje propio. No se puede vender ni eliminar.","status":"Confirmado","alternatives":[],"kind":"Coche"},{"id":26,"name":"Valkyrie — Militar Volador","category":"Aeronave","kind":"Helicóptero","stats":[null,null,null,null,null,null,null],"note":"Helicóptero militar grande. Sin estadísticas facilitadas.","status":"Confirmado","alternatives":[]},{"id":19,"name":"Bandito 1977","category":"Campo","stats":[7.1,7.5,3.5,7.4,3.5,828,593],"note":"Buggy monoplaza; pieza de colección.","status":"Confirmado","alternatives":[],"kind":"Coche"},{"id":16,"name":"Ocelot Jugular","category":"Utilitario","stats":[8.1,8.8,7.3,2,4,101,812],"note":"Coche para el día a día, cuatro huecos de maletero. Candidato a revisar por posible redundancia.","status":"Confirmado","alternatives":[],"kind":"Coche"},{"id":34,"name":"Patriot 1992","category":"Especial","kind":"Coche","stats":[null,null,null,null,null,null,null],"note":"Militar de colección. No registrable de forma normal y sin estadísticas consultables.","status":"Sin estadísticas consultables","alternatives":[]},{"id":8,"name":"Gauntlet Hellfire","category":"Especial","stats":[8.8,8.5,6.5,3.6,4.5,247,779],"note":"Totalmente antibalas, incluidos los neumáticos. Luces de policía.","status":"Confirmado","alternatives":[],"kind":"Coche"},{"id":11,"name":"Vitello — Pesadilla de Medianoche","category":"Mixto","stats":[8.4,8.8,7.9,6.8,6.2,737,844],"note":"Coche principal. Preparación mixta, estilo Batman, matrícula RATMAN.","status":"Confirmado","alternatives":[],"kind":"Coche"},{"id":13,"name":"Pfister Comet S2 — Paseo","category":"Carretera","stats":[8.9,8.8,8.2,1.9,3,94,863],"note":"Coche de paseo. Lo conservas porque te gusta mucho. Techo rígido retráctil.","status":"Confirmado","alternatives":[],"kind":"Coche"},{"id":14,"name":"Grotti Cheetah 1995 — 1010","category":"Carretera","stats":[9.2,8.3,8.3,2,3,96,849],"note":"Edición especial 1010 conseguida tras los cinco murales; sustituye al Cheetah anterior, vendido. Preparado para carretera 850: alerón alternativo (no el último), que mejora el asfalto de 8,1 a 8,3 y la carretera de 844 a 849. Actualizado el 22/12/2026.","status":"Confirmado","alternatives":[],"kind":"Coche"},{"id":27,"name":"Sea Sparrow — Volador Pequeño","category":"Aeronave","kind":"Helicóptero","stats":[null,null,null,null,null,null,null],"note":"Helicóptero pequeño anfibio; puede aterrizar en agua.","status":"Confirmado","alternatives":[]},{"id":20,"name":"Annis Elegy 1990 — Yago","category":"Carretera","stats":[7.6,8.6,6.9,2.1,3.9,107,779],"note":"Coche de Yago, preparado para pruebas de carretera con límite 780.","status":"Confirmado","alternatives":[],"kind":"Coche"},{"id":15,"name":"Truffade Thrax","category":"Carretera","stats":[9.7,9,6.6,2.5,3.9,136,825],"note":"Coche de Lucía. Preparado específicamente para ser el más veloz del juego.","status":"Confirmado","alternatives":[],"kind":"Coche"},{"id":28,"name":"Rhino — Tanque","category":"Especial","kind":"Tanque","stats":[null,null,null,null,null,null,null],"note":"Tanque grande. Poco manejable en zonas estrechas.","status":"Confirmado","alternatives":[]},{"id":9,"name":"Canis Camacho","category":"Campo","stats":[4.9,6.3,3,3.2,8.4,779,483],"note":"Preparado para carreras de tierra con límite de 780 puntos de montaña. Valores dictados el 26/12; los de tierra y fuerza difieren del registro anterior.","status":"Confirmado","alternatives":[["Asfalto · registro del 15 dic",[6.3,7.9,5.1,3.3,5.2,366,652]],["Campo anterior",[6.1,7.6,3,8.2,6.2,853,557]]],"kind":"Coche"},{"id":12,"name":"Outlaw","category":"Campo","stats":[4.2,7.3,3.1,9.2,3.5,847,508],"note":"El de mayor maniobrabilidad todoterreno del garaje.","status":"Confirmado","alternatives":[],"kind":"Coche"},{"id":18,"name":"Nagasaki SFB 1000 — Carreras","category":"Moto","stats":[8.2,8.9,8.7,1.9,4,91,872],"note":"Superbike dedicada a carretera.","status":"Confirmado","alternatives":[],"kind":"Moto"},{"id":22,"name":"Nagasaki SFB 1000 — Viuda Negra","category":"Moto","stats":[8,8.7,7.1,6.9,9.7,834,799],"note":"Moto principal de Batman. Negro mate, preparación mixta.","status":"Confirmado","alternatives":[],"kind":"Moto"},{"id":6,"name":"Pfister Comet 1988","category":"Carretera","stats":[7.3,8.3,7.4,2,3,98,777],"note":"Preparado para carreras de carretera con límite 780.","status":"Confirmado","alternatives":[],"kind":"Coche"},{"id":31,"name":"Marshall","category":"Especial","kind":"Coche","stats":[3.3,4.1,2.7,7.1,4.2,600,344],"note":"Monster truck; pieza de colección.","status":"Confirmado","alternatives":[]},{"id":1,"name":"Pegassi Vitello — Carreras","category":"Carretera","stats":[9,9,9.3,1.9,3.8,98,914],"note":"Configuración Whisler Motorsport. Es el mejor del garaje para carretera y carreras con límite 999.","status":"Confirmado","alternatives":[["Asfalto anterior",[8.9,9,8.9,2,3.7,99,898]]],"kind":"Coche"},{"id":23,"name":"Progen Emerus — Rubí","category":"Carretera","stats":[9.1,8.9,9.1,1.8,3.8,82,906],"note":"Competición 999.","status":"Confirmado","alternatives":[],"kind":"Coche"},{"id":24,"name":"Banshee Rally","category":"Campo","stats":[7.2,7.6,4.9,7.7,4,780,655],"note":"Preparado para rally.","status":"Confirmado","alternatives":[],"kind":"Coche"},{"id":33,"name":"Sánchez","category":"Moto","kind":"Moto","stats":[5.2,7.8,5.2,8.1,4,838,630],"note":"Moto de campo.","status":"Confirmado","alternatives":[]},{"id":32,"name":"Western Pulsebike — Moto a propulsión","category":"Moto","kind":"Moto","stats":[null,null,null,null,null,null,null],"note":"Chopper con propulsores laterales obtenida mediante SaveGarage. No permite consultar estadísticas ni pintar de forma normal. Pendiente de decidir si conservarla.","status":"Sin estadísticas consultables","alternatives":[]},{"id":29,"name":"Hauner’s Brigade — Brigada","category":"Especial","kind":"Transporte militar","stats":[1.6,1.1,1.9,5.4,3.4,338,155],"note":"Transporte militar de ruedas; pieza de colección.","status":"Confirmado","alternatives":[]},{"id":30,"name":"Antidisturbios","category":"Especial","kind":"Coche","stats":[2.4,2,2.8,2.6,5.4,135,245],"note":"Camión blindado policial. Sirenas que apartan el tráfico.","status":"Confirmado","alternatives":[]},{"id":35,"name":"P-996 Lazer","category":"Aeronave","kind":"Avión","stats":[null,null,null,null,null,null,null],"note":"Caza militar. Las puntuaciones de los vehículos terrestres no son aplicables.","status":"Confirmado","alternatives":[]}];
+const storageKey = 'garaje-gta-vi-revisiones-v1';
+async function api(path, options) {
+  const saved = JSON.parse(localStorage.getItem(storageKey) || '{}');
+  const cheetahHistory = saved[14];
+  const cheetahMigration = 'garaje-gta-vi-cheetah-1010-20261222';
+  if (!localStorage.getItem(cheetahMigration)) {
+    const prior = cheetahHistory?.[0];
+    const previousStats = [9.2, 8.3, 8.1, 2, 3, 96, 844];
+    if (prior?.stats?.length === 7 && prior.stats.every((n,i) => n === previousStats[i])) {
+      cheetahHistory.unshift({...prior, revision:prior.revision+1, stats:[9.2,8.3,8.3,2,3,96,849], changedAt:'2026-12-22T13:48:00Z'});
+      localStorage.setItem(storageKey,JSON.stringify(saved));
+    }
+    localStorage.setItem(cheetahMigration,'1');
+  }
+  const updateKey = 'garaje-gta-vi-inventario-20261226';
+  if (!localStorage.getItem(updateKey)) {
+    const confirmedIds = [11,22,7,8,9,17,19,16,4,21,12];
+    for (const id of confirmedIds) {
+      const base = libraryBase.find(v => v.id === id);
+      const history = saved[id];
+      if (base && history?.length && history[0].stats.some((n,i)=>n!==base.stats[i])) {
+        history.unshift({...history[0],revision:history[0].revision+1,stats:base.stats.slice(),changedAt:'2026-12-26T18:00:00+01:00'});
+      }
+    }
+    localStorage.setItem(storageKey,JSON.stringify(saved));
+    localStorage.setItem(updateKey,'1');
+  }
+  const current = base => ({...base, revision:0, notes:'',...saved[base.id]?.[0]});
+  if (!path) return libraryBase.map(current);
+  const base = libraryBase.find(v => '/'+v.id === path);
+  const history = saved[base.id] || [];
+  if (options?.method === 'PUT') {
+    const {revision,stats,notes} = JSON.parse(options.body);
+    if (revision !== current(base).revision) throw new Error('La ficha cambió. Ciérrala y vuelve a abrirla.');
+    history.unshift({revision:revision+1,stats,notes,changedAt:new Date().toISOString()});
+    saved[base.id] = history;
+    localStorage.setItem(storageKey,JSON.stringify(saved));
+  }
+  return {vehicle:current(base),base,history};
+}
+
+function render() {
+  const query = normalized($('search').value.trim());
+  const category = $('category').value;
+  const coverage = $('coverage').value;
+  const kind = $('kind').value;
+  const rows = vehicles.filter(v => {
+    const hasMissing = v.stats.some(x => x == null);
+    return (!kind || v.kind === kind) && (!category || v.category === category)
+      && (!coverage || (coverage === 'missing' ? hasMissing : !hasMissing))
+      && normalized([v.name,v.category,v.note,v.notes].join(' ')).includes(query);
+  });
+  const stat = Number(sort);
+  if (sort === 'name') rows.sort((a,b) => -direction * a.name.localeCompare(b.name,'es'));
+  if (Number.isInteger(stat)) rows.sort((a,b) => {
+    const x = columnValue(a,stat), y = columnValue(b,stat);
+    if (x == null || y == null) return Number(x == null) - Number(y == null);
+    return direction * (x-y);
+  });
+  $('total').textContent = vehicles.length;
+  for (const [id,i] of [['road',6],['dirt',5]]) {
+    const scores = vehicles.map(v => v.stats[i]).filter(x => x != null);
+    $(id).textContent = scores.length ? Math.max(...scores) : '—';
+  }
+  $('status').textContent = rows.length + ' de ' + vehicles.length + ' vehículos';
+  $('grid').setAttribute('aria-pressed',mode === 'grid');
+  $('comparison').setAttribute('aria-pressed',mode === 'table');
+  if (!rows.length) {
+    $('results').innerHTML = '<p>No hay vehículos con estos filtros.</p>';
+    return;
+  }
+  $('results').innerHTML = mode === 'grid'
+    ? '<div class="cards vehicle-list">' + rows.map(v => '<button class="card" data-id="'+v.id+'"><div><span class="badge">'+escape(v.category)+'</span><h3>'+title(v)+'</h3><p class="muted list-note">'+escape(v.note)+'</p></div><div class="scores"><div>Carretera<b>'+fmt(v.stats[6],6)+'</b></div><div>Montaña<b>'+fmt(v.stats[5],5)+'</b></div><div>Total<b>'+fmt(totalScore(v.stats),7)+'</b></div></div></button>').join('') + '</div>'
+    : '<div class="table-wrap" tabindex="0" aria-label="Tabla con desplazamiento horizontal"><table><thead><tr>'
+      + [['name','Vehículo'],...labels.map((label,i)=>[String(i),label]),['7','Total']].map(([key,label]) => '<th scope="col"'+(sort===key?' aria-sort="'+((direction===1)===(key!=='name')?'ascending':'descending')+'"':'')+'><button data-sort="'+key+'">'+label+(sort===key?' <span aria-hidden="true">·</span>':'')+'</button></th>').join('')
+      + '</tr></thead><tbody>'+rows.map(v=>'<tr><td><button data-id="'+v.id+'">'+title(v)+'</button></td>'+v.stats.map((x,i)=>'<td>'+fmt(x,i)+'</td>').join('')+'<td><strong>'+fmt(totalScore(v.stats),7)+'</strong></td></tr>').join('')+'</tbody></table></div>';
+}
+
+function historyMarkup(history, base) {
+  if (!history.length) return '<p>La ficha conserva los datos del inventario inicial.</p>';
+  const chronological = history.map((next,i) => {
+    const previous = history[i+1] || {stats:base.stats, notes:''};
+    const changes = labels.flatMap((label,k) => next.stats[k] === previous.stats[k] ? [] :
+      ['<li>'+label+' · '+fmt(previous.stats[k],k)+' → '+fmt(next.stats[k],k)+'</li>']);
+    if (next.notes !== previous.notes) changes.push('<li>Notas · '+escape(previous.notes || '—')+' → '+escape(next.notes || '—')+'</li>');
+    return '<div class="entry"><time datetime="'+escape(next.changedAt)+'">'+date.format(new Date(next.changedAt))+'</time><ul>'+changes.join('')+'</ul></div>';
+  });
+  return chronological.join('');
+}
+
+function fill({vehicle,history,base}) {
+  selected = vehicle;
+  $('vehicle-title').innerHTML = title(vehicle);
+  $('vehicle-category').textContent = vehicle.category;
+  $('provenance').textContent = 'Registro original · ' + base.status;
+  $('source-note').textContent = vehicle.note;
+  $('notes').value = vehicle.notes;
+  $('fields').innerHTML = vehicle.kind === 'Avión' ? '<p class="muted">Puntuaciones terrestres no aplicables.</p>' : labels.map((label,i) => '<label>'+label+'<input aria-label="'+label+'" name="stat'+i+'" type="number" inputmode="'+(i<5?'decimal':'numeric')+'" min="0" max="'+(i<5?10:999)+'" step="'+(i<5?'0.1':'1')+'" placeholder="—" value="'+(vehicle.stats[i]??'')+'"></label>').join('');
+  $('alternatives').innerHTML = vehicle.alternatives.length ? '<h3>Otras preparaciones registradas</h3>' + vehicle.alternatives.map(([name,stats]) =>
+    '<details class="entry"><summary>'+escape(name)+'</summary><ul>'+labels.map((label,i)=>'<li>'+label+' · '+fmt(stats[i],i)+'</li>').join('')+'</ul></details>').join('') : '';
+  $('history').innerHTML = historyMarkup(history,base);
+}
+
+async function openVehicle(id) {
+  try {
+    const result = await api('/'+id);
+    fill(result);
+    $('save-status').textContent = '';
+    if (!dialog.open) dialog.showModal();
+  } catch (error) {
+    $('status').textContent = error.message;
+  }
+}
+
+$('edit').addEventListener('submit',async event => {
+  event.preventDefault();
+  const button = event.submitter;
+  const form = new FormData(event.currentTarget);
+  const stats = selected.kind === 'Avión' ? selected.stats.slice() : labels.map((_,i)=>form.get('stat'+i)==='' ? null : Number(form.get('stat'+i)));
+  const notes = $('notes').value.trim();
+  if (stats.every((n,i)=>n===selected.stats[i]) && notes===selected.notes) {
+    $('save-status').textContent = 'Sin cambios.';
+    return;
+  }
+  button.disabled = true;
+  $('save-status').textContent = 'Guardando…';
+  try {
+    const id = selected.id;
+    const result = await api('/'+id,{
+      method:'PUT',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({revision:selected.revision,stats,notes})
+    });
+    vehicles = vehicles.map(v=>v.id===id?result.vehicle:v);
+    if (selected.id === id && dialog.open) {
+      fill(result);
+      $('save-status').textContent = 'Cambios guardados.';
+    }
+    render();
+  } catch (error) {
+    $('save-status').textContent = error.message;
+  } finally { button.disabled = false; }
+});
+$('close').onclick = () => dialog.close();
+$('results').addEventListener('click',event => {
+  const button = event.target.closest('button');
+  if (!button) return;
+  if (button.dataset.id) openVehicle(button.dataset.id);
+  if (button.dataset.sort) {
+    const key = button.dataset.sort;
+    direction = sort === key ? -direction : -1;
+    sort = key;
+    $('order').value = key;
+    render();
+    [...$('results').querySelectorAll('[data-sort]')].find(item => item.dataset.sort === key)?.focus();
+  }
+});
+$('order').add(new Option('Orden del garaje','default'));
+$('order').add(new Option('Nombre','name'));
+labels.forEach((label,i)=>$('order').add(new Option(label,String(i))));
+$('order').add(new Option('Total','7'));
+$('order').onchange = () => {sort=$('order').value; direction=-1; render();};
+for(const id of ['search','coverage','category','kind']) $(id).oninput = render;
+$('grid').onclick = () => {mode='grid';render();};
+$('comparison').onclick = () => {mode='table';render();};
+try {
+  vehicles = await api('');
+  for (const category of [...new Set(vehicles.map(v=>v.category))].sort()) $('category').add(new Option(category,category));
+  render();
+} catch (error) {
+  $('status').textContent = error.message;
+}
+</script></body></html>
